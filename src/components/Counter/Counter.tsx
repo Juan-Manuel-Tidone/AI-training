@@ -10,6 +10,7 @@ export function Counter() {
       <span key={count} className="counter__value" aria-live="polite">
         {count}
       </span>
+      {/* El actualizador funcional usa el valor más reciente en clics consecutivos. */}
       <button className="counter__button" onClick={() => setCount((c) => c + 1)}>
         Haz clic
       </button>
