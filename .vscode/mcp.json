@@ -1,0 +1,37 @@
+{
+	"servers": {
+		"github": {
+			"command": "npx",
+			"args": [
+				"-y",
+				"@modelcontextprotocol/server-github"
+			],
+			"env": {
+				"GITHUB_PERSONAL_ACCESS_TOKEN": "${input:mcp-ca8a150b-3bed-4cba-a9a9-d0a58dc9f167}",
+				"OWNER": "${input:mcp-62d0a7a9-1a00-4211-b491-70e36cbaf98a}",
+				"REPO": "${input:mcp-87eab999-75a1-425c-a6a0-1fae1cb4321a}"
+			},
+			"type": "stdio"
+		}
+	},
+	"inputs": [
+		{
+			"id": "mcp-ca8a150b-3bed-4cba-a9a9-d0a58dc9f167",
+			"type": "promptString",
+			"description": "GitHub Personal Access Token",
+			"password": true
+		},
+		{
+			"id": "mcp-62d0a7a9-1a00-4211-b491-70e36cbaf98a",
+			"type": "promptString",
+			"description": "GitHub Repository Owner",
+			"password": true
+		},
+		{
+			"id": "mcp-87eab999-75a1-425c-a6a0-1fae1cb4321a",
+			"type": "promptString",
+			"description": "GitHub Repository Name",
+			"password": true
+		}
+	]
+}
